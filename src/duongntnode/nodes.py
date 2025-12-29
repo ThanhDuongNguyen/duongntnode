@@ -1,4 +1,5 @@
 from inspect import cleandoc
+from .segformer_ultra import Segformer_Clothes, Segformer_Fashion
 class Example:
     """
     A example node
@@ -109,10 +110,14 @@ class Example:
 # A dictionary that contains all nodes you want to export with their names
 # NOTE: names should be globally unique
 NODE_CLASS_MAPPINGS = {
-    "Example": Example
+    "Example": Example,
+    "Segformer_Clothes_Duongnt": Segformer_Clothes,
+    "Segformer_Fashion_Duongnt": Segformer_Fashion,
 }
 
 # A dictionary that contains the friendly/humanly readable titles for the nodes
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "Example": "Example Node"
+    "Example": "Example Node",
+    "Segformer_Clothes_Duongnt": "Segformer Clothes Duongnt",
+    "Segformer_Fashion_Duongnt": "Segformer Fashion Duongnt",
 }
